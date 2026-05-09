@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+  overflow: hidden;
+  color: #ffffff;
+}
+
+.card {
+  margin-left: 600px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.5), -1px -1px 2px rgba(255, 255, 255, 0.1),
+    1px 1px 2px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(1rem);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: 1s cubic-bezier(0.16, 1, 0.3, 1) cardEnter;
+}
+
+.card__row {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 2rem;
+}
+
+.card__title {
+  font-weight: 600;
+  font-size: 2.5rem;
+  color: #00d4ff;
+  font-weight: 500;
+  margin: 1rem 0 1.5rem;
+  text-shadow: 0 0 10px #00d4ff;
+}
+
+.card__col {
+  padding-right: 2rem;
+}
+
+.card__input {
+  background: none;
+  border: none;
+  border-bottom: dashed 0.2rem rgba(0, 212, 255, 0.3);
+  font-size: 1.2rem;
+  color: #ffffff;
+  text-shadow: 0 3px 2px rgba(0, 0, 0, 0.3);
+}
+
+.card__input--large {
+  font-size: 2rem;
+}
+
+.card__input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+  text-shadow: none;
+}
+
+.card__input:focus {
+  outline: none;
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px #00d4ff;
+}
+
+.card__label {
+  display: block;
+  color: #cccccc;
+  text-shadow: 0 2px 2px rgba(0, 0, 0, 0.4);
+  font-weight: 400;
+}
+
+.card__chip {
+  align-self: flex-end;
+}
+
+.card__chip img {
+  width: 3rem;
+}
+
+.card__brand {
+  font-size: 3rem;
+  color: #00d4ff;
+  min-width: 100px;
+  min-height: 75px;
+  text-align: right;
+  text-shadow: 0 0 10px #00d4ff;
+}
+
+@keyframes cardEnter {
+  from {
+    transform: translateY(100vh);
+    opacity: 0.1;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.pay {
+  width: 200px;
+  background: #00d4ff;
+  border: none;
+  height: 40px;
+  font-size: 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #000000;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00d4ff;
+  margin-left: 100px;
+}
+
+.pay:hover {
+  background: #0099cc;
+  box-shadow: 0 0 20px #00d4ff, 0 0 30px #00d4ff;
+}
+
+.pay a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+}
+
+.btn {
+  width: 200px;
+  background: #00d4ff;
+  border: none;
+  height: 40px;
+  font-size: 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #000000;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00d4ff;
+}
+
+.btn:hover {
+  background: #0099cc;
+  box-shadow: 0 0 20px #00d4ff, 0 0 30px #00d4ff;
+}
+
+.btn a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+}
+
+
